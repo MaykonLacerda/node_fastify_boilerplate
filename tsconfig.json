@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "inlineSourceMap": true,
+    "inlineSources": true,
+    "sourceRoot": "/",
+    "esModuleInterop": true,
+    "emitDecoratorMetadata": true,
+    "isolatedModules": true,
+    "experimentalDecorators": true,
+    "removeComments": false,
+    "noImplicitAny": false,
+    "resolveJsonModule": true,
+    "outDir": "./build/src",
+    "preserveConstEnums": true,
+    "strictNullChecks": true,
+    "rootDir": "./src",
+    "typeRoots": ["node_modules/@types"],
+    "allowJs": true,
+  },
+  "exclude": ["node_modules", ".serverless", ".build"],
+  "include": ["src/**/*", "tst/**/*"]
+}
